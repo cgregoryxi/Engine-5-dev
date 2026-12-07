@@ -1,0 +1,16 @@
+node_modules/
+desktop-dist/
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+android/.gradle/
+android/app/build/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+*.log
+.env*
+*.p12
+*.pfx
+*.key
+*.mobileprovision

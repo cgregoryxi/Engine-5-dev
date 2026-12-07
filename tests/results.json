@@ -1,0 +1,891 @@
+{
+  "app": "Engine 5: Playful Patrol",
+  "release": "1.0.0",
+  "sourceFile": "Engine_5_Fun_Patrol_3_1_Approval.html",
+  "sourceSHA256": "a459e755eafa503b6cf0ab7095cedcfdc89b3dbf67560c8a37f604ec8dfd9b83",
+  "runtime": {
+    "nodeUsedForStaticAndScriptTests": "v20.20.2",
+    "chromium": "134.0.6998.35",
+    "nativeToolchainRequired": "Node 24+, Capacitor 9 / Xcode 27+; not installed or compiled here"
+  },
+  "approvedClassicModulesByteIdentical": true,
+  "audioDefinitionsByteIdentical": true,
+  "ui": {
+    "scope": "Chromium DOM/UI with real audio and scene-graph service bridges, not real Safari/Windows/iOS or full WebGL",
+    "results": [
+      {
+        "name": "Command Center and Settings share a parent in correct order",
+        "pass": true
+      },
+      {
+        "name": "Moved Command button opens real panel binding",
+        "pass": true
+      },
+      {
+        "name": "Adjacent Settings opens correct modal",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: fire",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: monster",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: icecream",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: dirtbike",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: clown",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: gokart",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: race",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: tractor",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: spaceship",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: robot",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: pirate",
+        "pass": true
+      },
+      {
+        "name": "Theme/cockpit retained: duck",
+        "pass": true
+      },
+      {
+        "name": "Preview initializes actual sound graph",
+        "pass": true
+      },
+      {
+        "name": "Display tab stops preview",
+        "pass": true
+      },
+      {
+        "name": "Installation controls present",
+        "pass": true
+      },
+      {
+        "name": "Equipment hotkeys blocked by Settings",
+        "pass": true
+      },
+      {
+        "name": "Driving input blocked by Settings",
+        "pass": true
+      },
+      {
+        "name": "Escape closes modal",
+        "pass": true
+      },
+      {
+        "name": "Touch Drive switch retained",
+        "pass": true
+      },
+      {
+        "name": "Independent joystick and GO fingers work",
+        "pass": true
+      },
+      {
+        "name": "Touch cancellation clears axes",
+        "pass": true
+      },
+      {
+        "name": "Settings parks touch driving",
+        "pass": true
+      },
+      {
+        "name": "Cab inspection shortcut retained",
+        "pass": true
+      },
+      {
+        "name": "Reset restores Fire stock steering and tires",
+        "pass": true
+      },
+      {
+        "name": "Desktop: headerInside",
+        "pass": true
+      },
+      {
+        "name": "Desktop: adjacent",
+        "pass": true
+      },
+      {
+        "name": "Desktop: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "Desktop: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "Desktop: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "Desktop: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Desktop: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Desktop: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Laptop: headerInside",
+        "pass": true
+      },
+      {
+        "name": "Laptop: adjacent",
+        "pass": true
+      },
+      {
+        "name": "Laptop: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "Laptop: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "Laptop: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "Laptop: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Laptop: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Laptop: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: headerInside",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: adjacent",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: touch inside",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized landscape: touch separate",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: headerInside",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: adjacent",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: touch inside",
+        "pass": true
+      },
+      {
+        "name": "iPad-sized portrait: touch separate",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: headerInside",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: adjacent",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: touch inside",
+        "pass": true
+      },
+      {
+        "name": "iPhone-sized portrait: touch separate",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: headerInside",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: adjacent",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: touch inside",
+        "pass": true
+      },
+      {
+        "name": "Phone landscape: touch separate",
+        "pass": true
+      },
+      {
+        "name": "Small phone: headerInside",
+        "pass": true
+      },
+      {
+        "name": "Small phone: adjacent",
+        "pass": true
+      },
+      {
+        "name": "Small phone: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "Small phone: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "Small phone: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "Small phone: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Small phone: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Small phone: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Small phone: touch inside",
+        "pass": true
+      },
+      {
+        "name": "Small phone: touch separate",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: headerInside",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: adjacent",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: touchTargets",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: noBrandOverlap",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: touchAuto",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: sound modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: display modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: controls modal bounds/overflow",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: touch inside",
+        "pass": true
+      },
+      {
+        "name": "Small landscape: touch separate",
+        "pass": true
+      }
+    ],
+    "errors": [],
+    "layouts": [
+      {
+        "profile": "Desktop",
+        "width": 1440,
+        "height": 900,
+        "touchEmulation": false,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      },
+      {
+        "profile": "Laptop",
+        "width": 1366,
+        "height": 768,
+        "touchEmulation": false,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      },
+      {
+        "profile": "iPad-sized landscape",
+        "width": 1024,
+        "height": 768,
+        "touchEmulation": true,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      },
+      {
+        "profile": "iPad-sized portrait",
+        "width": 768,
+        "height": 1024,
+        "touchEmulation": true,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      },
+      {
+        "profile": "iPhone-sized portrait",
+        "width": 390,
+        "height": 844,
+        "touchEmulation": true,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      },
+      {
+        "profile": "Phone landscape",
+        "width": 844,
+        "height": 390,
+        "touchEmulation": true,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      },
+      {
+        "profile": "Small phone",
+        "width": 320,
+        "height": 568,
+        "touchEmulation": true,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      },
+      {
+        "profile": "Small landscape",
+        "width": 568,
+        "height": 320,
+        "touchEmulation": true,
+        "headerInside": true,
+        "adjacent": true,
+        "touchTargets": true,
+        "noBrandOverlap": true,
+        "touchAuto": true
+      }
+    ]
+  },
+  "serviceWorker": {
+    "scope": "Real Chromium service worker/cache with synthetic module dependencies served from two local origins; NOT real-Three.js/offline gameplay or iOS Safari validation.",
+    "results": [
+      {
+        "name": "All declared files cached before ready",
+        "pass": true
+      },
+      {
+        "name": "Cross-origin addon module graph loads",
+        "pass": true
+      },
+      {
+        "name": "Worker claims scope under a subfolder",
+        "pass": true
+      },
+      {
+        "name": "Cold-style offline reload serves HTML and cross-origin modules",
+        "pass": true
+      },
+      {
+        "name": "Home-screen-style navigation query works offline",
+        "pass": true
+      },
+      {
+        "name": "Explicit retry repairs a removed cached dependency",
+        "pass": true
+      },
+      {
+        "name": "New build waits for user approval",
+        "pass": true
+      },
+      {
+        "name": "Approved update reloads new cached build",
+        "pass": true
+      },
+      {
+        "name": "Cache cleanup preserves unrelated projects",
+        "pass": true
+      },
+      {
+        "name": "Missing required asset prevents Offline ready",
+        "pass": true
+      }
+    ],
+    "errors": []
+  },
+  "nativePreparation": [
+    {
+      "name": "Bundling script runs with a version-matched synthetic package",
+      "pass": true
+    },
+    {
+      "name": "Transitive local addon dependency copied and listed",
+      "pass": true
+    },
+    {
+      "name": "Bundled import map has no runtime CDN modules",
+      "pass": true
+    },
+    {
+      "name": "Bundling changes cache version and dependency manifest",
+      "pass": true
+    },
+    {
+      "name": "Bundled fixture passes static deployment checks",
+      "pass": true
+    },
+    {
+      "name": "Desktop verifier accepts complete vendored bundle",
+      "pass": true
+    },
+    {
+      "name": "Desktop verifier rejects changed dependency bytes",
+      "pass": true
+    },
+    {
+      "name": "Desktop verifier rejects unprepared CDN-only release folder",
+      "pass": true
+    },
+    {
+      "name": "iOS generation guard rejects placeholder identifier",
+      "pass": true
+    }
+  ],
+  "models": [
+    {
+      "name": "Drive keyboard parity w",
+      "pass": true
+    },
+    {
+      "name": "Inspect keyboard parity w",
+      "pass": true
+    },
+    {
+      "name": "Drive keyboard parity s",
+      "pass": true
+    },
+    {
+      "name": "Inspect keyboard parity s",
+      "pass": true
+    },
+    {
+      "name": "Drive keyboard parity a",
+      "pass": true
+    },
+    {
+      "name": "Inspect keyboard parity a",
+      "pass": true
+    },
+    {
+      "name": "Drive keyboard parity d",
+      "pass": true
+    },
+    {
+      "name": "Inspect keyboard parity d",
+      "pass": true
+    },
+    {
+      "name": "Analog throttle and steering parity",
+      "pass": true
+    },
+    {
+      "name": "Joystick dead zone",
+      "pass": true
+    },
+    {
+      "name": "GO plus joystick independent fingers",
+      "pass": true
+    },
+    {
+      "name": "Touch clear returns neutral",
+      "pass": true
+    },
+    {
+      "name": "County houses and trees retained",
+      "pass": true
+    },
+    {
+      "name": "Dispatch at 30 seconds",
+      "pass": true
+    },
+    {
+      "name": "Water extinguishes fire",
+      "pass": true
+    },
+    {
+      "name": "Fixed driver mount retained",
+      "pass": true
+    },
+    {
+      "name": "Ladder extension retained",
+      "pass": true
+    },
+    {
+      "name": "Door mirroring retained",
+      "pass": true
+    },
+    {
+      "name": "Tree launch landing and reset retained",
+      "pass": true
+    }
+  ],
+  "audioRenders": [
+    {
+      "theme": "fire",
+      "finite": true,
+      "peak": 0.2700852155685425,
+      "rms": 0.08113457419367275,
+      "pass": true
+    },
+    {
+      "theme": "monster",
+      "finite": true,
+      "peak": 0.19481956958770752,
+      "rms": 0.08584009537303057,
+      "pass": true
+    },
+    {
+      "theme": "icecream",
+      "finite": true,
+      "peak": 0.18032211065292358,
+      "rms": 0.07672337125421494,
+      "pass": true
+    },
+    {
+      "theme": "dirtbike",
+      "finite": true,
+      "peak": 0.2619088590145111,
+      "rms": 0.08679282684067027,
+      "pass": true
+    },
+    {
+      "theme": "clown",
+      "finite": true,
+      "peak": 0.19044028222560883,
+      "rms": 0.07830907494791703,
+      "pass": true
+    },
+    {
+      "theme": "gokart",
+      "finite": true,
+      "peak": 0.16131143271923065,
+      "rms": 0.08770058330123523,
+      "pass": true
+    },
+    {
+      "theme": "race",
+      "finite": true,
+      "peak": 0.2546168565750122,
+      "rms": 0.0906612291097935,
+      "pass": true
+    },
+    {
+      "theme": "tractor",
+      "finite": true,
+      "peak": 0.1832890659570694,
+      "rms": 0.08072140851406737,
+      "pass": true
+    },
+    {
+      "theme": "spaceship",
+      "finite": true,
+      "peak": 0.1693517118692398,
+      "rms": 0.08473053786677097,
+      "pass": true
+    },
+    {
+      "theme": "robot",
+      "finite": true,
+      "peak": 0.16353070735931396,
+      "rms": 0.08451127551387934,
+      "pass": true
+    },
+    {
+      "theme": "pirate",
+      "finite": true,
+      "peak": 0.18258510529994965,
+      "rms": 0.07380342333662249,
+      "pass": true
+    },
+    {
+      "theme": "duck",
+      "finite": true,
+      "peak": 0.17931054532527924,
+      "rms": 0.07941431424138141,
+      "pass": true
+    }
+  ],
+  "syntax": [
+    {
+      "file": "web/index.html",
+      "block": 0,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 1,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 2,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 3,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 4,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 5,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 6,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 7,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 8,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 10,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 11,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/index.html",
+      "block": 12,
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "scripts/preview.mjs",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "scripts/check-ios-id.mjs",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "scripts/prepare-offline.mjs",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "scripts/verify.mjs",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "desktop/main.cjs",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "web/sw.js",
+      "pass": true,
+      "error": ""
+    }
+  ],
+  "notExecuted": [
+    "Real-Three.js CDN download/full-scene WebGL startup or real GPU performance in this environment",
+    "Physical iPad/iPhone/Android tests or actual Safari/Firefox/Edge engine runs",
+    "npm dependency installation, Electron launch/packaging, Xcode/native compilation",
+    "Signing/notarization, App Store/TestFlight upload or production deployment"
+  ],
+  "classification": {
+    "web": "Static-hosting release folder; initial CDN download, then service-worker caching after success",
+    "native": "Build source/scaffolds, not compiled installers; local-asset preparation required",
+    "cacheTests": "Real Chromium service worker with synthetic dependencies on two local origins, HTTP cache disabled for offline navigation",
+    "uiTests": "Actual DOM/input/audio with scene-graph service bridges, not full WebGL"
+  },
+  "previewServer": {
+    "manifestMIME": "application/manifest+json",
+    "javascriptMIME": "text/javascript; charset=utf-8",
+    "manifestStatus": 200,
+    "swStatus": 200
+  }
+}

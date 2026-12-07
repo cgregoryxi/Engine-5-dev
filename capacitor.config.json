@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.enginefive.playfulpatrol",
+  "appName": "Engine 5: Playful Patrol",
+  "webDir": "web",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

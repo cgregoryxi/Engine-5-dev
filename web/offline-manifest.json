@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0-bundled",
+  "mode": "bundled",
+  "files": [
+    "./index.html",
+    "./manifest.webmanifest",
+    "./icons/icon-192.png",
+    "./icons/icon-512.png",
+    "./icons/maskable-512.png",
+    "./icons/apple-touch-icon.png",
+    "./vendor/three/build/three.module.js",
+    "./vendor/three/examples/jsm/controls/OrbitControls.js",
+    "./vendor/three/examples/jsm/environments/RoomEnvironment.js"
+  ],
+  "note": "All game module dependencies are local. Native builds skip service-worker setup."
+}

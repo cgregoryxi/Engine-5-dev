@@ -1,0 +1,9 @@
+{
+  "name": "Engine 5: Playful Patrol",
+  "version": "1.0.0",
+  "approvedSource": "Engine_5_Fun_Patrol_3_1_Approval.html",
+  "approvedSourceSHA256": "a459e755eafa503b6cf0ab7095cedcfdc89b3dbf67560c8a37f604ec8dfd9b83",
+  "webDefaultMode": "cdn-first-install",
+  "nativeStatus": "source/scaffold only; no native binary compiled",
+  "threeVersion": "0.160.0"
+}

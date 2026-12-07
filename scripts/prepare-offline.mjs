@@ -1,0 +1,17 @@
+
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),web=path.join(root,'web');
+const vendorIndex=process.argv.indexOf('--vendor');const three=vendorIndex>=0?path.resolve(process.argv[vendorIndex+1]):path.join(root,'node_modules','three');
+const pkg=JSON.parse(fs.readFileSync(path.join(three,'package.json'),'utf8'));if(pkg.version!=='0.160.0')throw Error('Use exactly Three.js 0.160.0 to preserve the approved game.');
+const dest=path.join(web,'vendor','three'),queue=['build/three.module.js','examples/jsm/controls/OrbitControls.js','examples/jsm/environments/RoomEnvironment.js'],done=new Set();
+function relativeModule(file,spec){if(spec==='three')return 'build/three.module.js';if(spec.startsWith('three/addons/'))return 'examples/jsm/'+spec.slice('three/addons/'.length);if(spec.startsWith('.'))return path.posix.normalize(path.posix.join(path.posix.dirname(file),spec));throw Error('Unexpected bare module dependency: '+spec)}
+while(queue.length){const file=queue.shift();if(done.has(file))continue;if(file.startsWith('../')||path.isAbsolute(file))throw Error('Module escapes vendor root');const from=path.join(three,file),to=path.join(dest,file);const text=fs.readFileSync(from,'utf8');fs.mkdirSync(path.dirname(to),{recursive:true});fs.writeFileSync(to,text);
+ const specs=[...text.matchAll(/\bfrom\s*['"]([^'"]+)['"]/g),...text.matchAll(/\bimport\s*['"]([^'"]+)['"]/g),...text.matchAll(/\bimport\s*\(\s*['"]([^'"]+)['"]\s*\)/g)].map(m=>m[1]);
+ for(const spec of specs){const rel=relativeModule(file,spec);if(!done.has(rel))queue.push(rel)}done.add(file);}
+fs.copyFileSync(path.join(three,'LICENSE'),path.join(dest,'LICENSE'));
+let html=fs.readFileSync(path.join(web,'index.html'),'utf8');const map={imports:{three:'./vendor/three/build/three.module.js','three/addons/':'./vendor/three/examples/jsm/'}};
+if(!/<script type="importmap">[\s\S]*?<\/script>/.test(html))throw Error('Import map not found');html=html.replace(/<script type="importmap">[\s\S]*?<\/script>/,'<script type="importmap">'+JSON.stringify(map)+'</script>');fs.writeFileSync(path.join(web,'index.html'),html);
+const config=JSON.parse(fs.readFileSync(path.join(web,'offline-manifest.json'),'utf8'));config.mode='bundled';config.version=JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8')).version+'-bundled';config.files=config.files.filter(x=>!x.startsWith('https://')&&!x.includes('/vendor/'));for(const file of [...done].sort())config.files.push('./vendor/three/'+file);config.note='All game module dependencies are local. Native builds skip service-worker setup.';fs.writeFileSync(path.join(web,'offline-manifest.json'),JSON.stringify(config,null,2));
+let sw=fs.readFileSync(path.join(web,'sw.js'),'utf8');sw=sw.replace(/const VERSION='[^']+';/,"const VERSION='"+config.version+"';");fs.writeFileSync(path.join(web,'sw.js'),sw);
+const files=[...done].sort().map(file=>{const relative='vendor/three/'+file;return {path:relative,sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(web,relative))).digest('hex')}});fs.writeFileSync(path.join(web,'vendor-ready.json'),JSON.stringify({three:'0.160.0',build:config.version,files},null,2));
+console.log('Prepared '+files.length+' local Three.js modules. Runtime CDN imports removed. Run npm run verify, then sync/build your target.');

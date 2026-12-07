@@ -1,0 +1,44 @@
+{
+  "appId": "com.example.enginefive.playfulpatrol",
+  "productName": "Engine 5 Playful Patrol",
+  "directories": {
+    "output": "desktop-dist",
+    "buildResources": "assets"
+  },
+  "files": [
+    "desktop/main.cjs",
+    "web/**/*",
+    "assets/icon.png",
+    "package.json",
+    "!node_modules/**"
+  ],
+  "asar": true,
+  "artifactName": "Engine-5-Playful-Patrol-${version}-${os}-${arch}.${ext}",
+  "win": {
+    "target": [
+      "nsis"
+    ],
+    "icon": "assets/icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true
+  },
+  "mac": {
+    "target": [
+      "dmg",
+      "zip"
+    ],
+    "icon": "assets/icon.icns",
+    "category": "public.app-category.games",
+    "hardenedRuntime": true
+  },
+  "linux": {
+    "target": [
+      "AppImage"
+    ],
+    "icon": "assets/icon.png",
+    "category": "Game"
+  }
+}

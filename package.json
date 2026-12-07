@@ -1,0 +1,33 @@
+{
+  "name": "engine5-playful-patrol",
+  "productName": "Engine 5: Playful Patrol",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Approved Engine 5 gameplay, installable web build, and desktop/iOS build projects.",
+  "main": "desktop/main.cjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "prepare:offline": "node scripts/prepare-offline.mjs",
+    "verify": "node scripts/verify.mjs",
+    "desktop:run": "npm run prepare:offline && electron desktop/main.cjs",
+    "desktop:build": "npm run prepare:offline && electron-builder --config desktop/builder.json --publish never",
+    "desktop:build:win": "npm run prepare:offline && electron-builder --config desktop/builder.json --win --publish never",
+    "desktop:build:mac": "npm run prepare:offline && electron-builder --config desktop/builder.json --mac --publish never",
+    "ios:add": "npm run prepare:offline && node scripts/check-ios-id.mjs && cap add ios",
+    "ios:sync": "npm run prepare:offline && cap sync ios",
+    "ios:open": "cap open ios",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.0",
+    "@capacitor/core": "^9",
+    "@capacitor/ios": "^9"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9",
+    "electron": "latest",
+    "electron-builder": "latest"
+  }
+}
